@@ -18,6 +18,7 @@ const HeroImage = () => {
               // src={imagePaths.generic.i10}
               // src={imagePaths.generic.i11}
               // src={imagePaths.generic.i12}
+              
 
               alt="Hero placeholder"
               priority

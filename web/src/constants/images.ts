@@ -12,5 +12,6 @@ export const imagePaths = {
     i10: "/images/i10.png",
     i11: "/images/i11.png",
     i12: "/images/i12.png",
+    i13: "/images/i13.png"
   },
 } as const;
