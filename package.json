@@ -1,8 +1,15 @@
 {
+  "name": "cv-next-monorepo",
+  "private": true,
+  "packageManager": "pnpm@10.18.3",
   "scripts": {
-    "dev": "concurrently \"npm --prefix web run dev\" \"npm --prefix studio run dev\""
-  },  
+    "dev": "pnpm --parallel --filter web --filter cv dev",
+    "build": "pnpm --filter web --filter cv build",
+    "lint": "pnpm --filter web lint",
+    "typecheck": "pnpm --filter web typecheck"
+  },
   "devDependencies": {
-    "concurrently": "^9.2.0"
+    "@types/react": "^19",
+    "@types/react-dom": "^19"
   }
 }

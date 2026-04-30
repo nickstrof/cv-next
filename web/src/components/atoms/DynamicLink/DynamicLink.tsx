@@ -2,10 +2,9 @@
 "use client"
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { ReactNode } from "react";
 interface DynamicLinkProps {
   href: string;
-  children: ReactNode;
+  children: unknown;
   className?: string;
   target?: string;
   ariaLabel?: string;
@@ -24,7 +23,7 @@ interface DynamicLinkProps {
   if (!href) return null;
   return (
     <Link className={className} href={fullHref} aria-label={ariaLabel} target={target}>
-      {children}
+      {children as never}
     </Link>
   );
 };

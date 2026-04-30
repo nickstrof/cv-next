@@ -21,8 +21,7 @@ export type BlogPostData = {
   coverImage?: SanityImage;
   author?: Author;
   date: string;
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  content: any[];           // ή PortableTextBlock[]
+  content: unknown[];
 
   articleCategories?: Category[];
 };
