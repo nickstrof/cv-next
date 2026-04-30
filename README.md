@@ -30,13 +30,13 @@
 
 ## Running Locally
 
-This application requires Node.js v16.13+.
+This application requires Node.js v20.9+ and pnpm.
 
 ```bash
 git clone https://github.com/nickstrof/cv-next
 cd cv-next
-npm install
-npm run dev
+pnpm install
+pnpm dev
 ```
 
 This will start both the Next.js development server (web) and Sanity Studio concurrently.
@@ -46,15 +46,15 @@ This will start both the Next.js development server (web) and Sanity Studio conc
 **Web (Next.js):**
 ```bash
 cd web
-npm install
-npm run dev
+pnpm install
+pnpm dev
 ```
 
 **Studio (Sanity):**
 ```bash
 cd studio
-npm install
-npm run dev
+pnpm install
+pnpm dev
 ```
 
 ## Cloning / Forking

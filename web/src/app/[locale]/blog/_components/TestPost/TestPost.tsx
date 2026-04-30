@@ -5,7 +5,7 @@ import { urlFor } from "@/lib/sanity/sanity.image";
 import { useLocale } from 'next-intl';
 import { imagePaths } from '@/constants/images';
 import { PortableTextToPlain } from "@/helpers";
-import type { PortableTextBlock } from 'sanity';
+import type { PortableTextBlock } from '@portabletext/types';
 import './TestPost.css';
 interface TestPostProps {
   post: {
